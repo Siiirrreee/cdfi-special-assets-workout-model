@@ -1,0 +1,301 @@
+{
+  "portfolio_total": 216536000.0,
+  "special_assets_balance": 29253000.0,
+  "special_assets_loans": 6,
+  "non_accrual_loans": 4,
+  "non_accrual_balance": 19234000.0,
+  "allowance_total": 4390627.0,
+  "summary": [
+    {
+      "grade_name": "Pass 2",
+      "loans": 4,
+      "balance": 11779000.0,
+      "allowance": 58895.0,
+      "share_of_balance_%": 5.439742121402446
+    },
+    {
+      "grade_name": "Pass 3",
+      "loans": 16,
+      "balance": 92561000.0,
+      "allowance": 740488.0,
+      "share_of_balance_%": 42.74624080984224
+    },
+    {
+      "grade_name": "Pass 4",
+      "loans": 9,
+      "balance": 45877000.0,
+      "allowance": 550524.0,
+      "share_of_balance_%": 21.18677725643773
+    },
+    {
+      "grade_name": "Pass/Watch 5",
+      "loans": 5,
+      "balance": 37066000.0,
+      "allowance": 741320.0,
+      "share_of_balance_%": 17.11770791000111
+    },
+    {
+      "grade_name": "Special Mention",
+      "loans": 2,
+      "balance": 10019000.0,
+      "allowance": 400760.0,
+      "share_of_balance_%": 4.626944249455056
+    },
+    {
+      "grade_name": "Substandard",
+      "loans": 2,
+      "balance": 8588000.0,
+      "allowance": 393760.0,
+      "share_of_balance_%": 3.9660841615251043
+    },
+    {
+      "grade_name": "Doubtful",
+      "loans": 2,
+      "balance": 10646000.0,
+      "allowance": 1504880.0,
+      "share_of_balance_%": 4.9165034913363135
+    }
+  ],
+  "workouts": [
+    {
+      "loan_id": "CD-1018",
+      "options": {
+        "Loan modification": 5184021.346419321,
+        "Note sale": 4078617.265934974,
+        "Foreclosure / OREO": 5024285.821202891
+      },
+      "recovery_pct": {
+        "Loan modification": 74.53661173859557,
+        "Note sale": 58.64295134342162,
+        "Foreclosure / OREO": 72.23991116035789
+      },
+      "best": "Loan modification",
+      "mod_if_performs": 5774689.662353505,
+      "mod_if_redefaults": 4879709.069025782,
+      "redefault_prob": 0.6599789094174175,
+      "io_dscr": 1.3497216801889698,
+      "amortizing_dscr": 0.876680727055055,
+      "breakeven_redefault": 0.8384582266308784,
+      "sector": "Charter school",
+      "sensitivity": [
+        {
+          "collateral_shock_%": -30.0,
+          "Loan modification": 65.35543239830506,
+          "Note sale": 58.64295134342162,
+          "Foreclosure / OREO": 56.62627529444086,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": -20.0,
+          "Loan modification": 68.41582551173522,
+          "Note sale": 58.64295134342162,
+          "Foreclosure / OREO": 61.830820583079884,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": -10.0,
+          "Loan modification": 71.4762186251654,
+          "Note sale": 58.64295134342162,
+          "Foreclosure / OREO": 67.03536587171887,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": 0.0,
+          "Loan modification": 74.53661173859557,
+          "Note sale": 58.64295134342162,
+          "Foreclosure / OREO": 72.23991116035789,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": 10.0,
+          "Loan modification": 77.59700485202573,
+          "Note sale": 58.64295134342162,
+          "Foreclosure / OREO": 77.44445644899692,
+          "best": "Loan modification"
+        }
+      ]
+    },
+    {
+      "loan_id": "CD-1005",
+      "options": {
+        "Loan modification": 4240135.9260218,
+        "Note sale": 3524832.328748596,
+        "Foreclosure / OREO": 4044613.5790451276
+      },
+      "recovery_pct": {
+        "Loan modification": 82.30077496160327,
+        "Note sale": 68.41677656732523,
+        "Foreclosure / OREO": 78.5056983510312
+      },
+      "best": "Loan modification",
+      "mod_if_performs": 4277670.904449354,
+      "mod_if_redefaults": 3902321.120173818,
+      "redefault_prob": 0.1,
+      "io_dscr": 2.0271350931677015,
+      "amortizing_dscr": 1.3166790556911443,
+      "breakeven_redefault": 0.6209070450221549,
+      "sector": "Affordable housing",
+      "sensitivity": [
+        {
+          "collateral_shock_%": -30.0,
+          "Loan modification": 80.79583474295754,
+          "Note sale": 68.41677656732523,
+          "Foreclosure / OREO": 61.61471702263878,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": -20.0,
+          "Loan modification": 81.29748148250611,
+          "Note sale": 68.41677656732523,
+          "Foreclosure / OREO": 67.24504413210295,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": -10.0,
+          "Loan modification": 81.7991282220547,
+          "Note sale": 68.41677656732523,
+          "Foreclosure / OREO": 72.87537124156707,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": 0.0,
+          "Loan modification": 82.30077496160327,
+          "Note sale": 68.41677656732523,
+          "Foreclosure / OREO": 78.5056983510312,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": 10.0,
+          "Loan modification": 82.80242170115183,
+          "Note sale": 68.41677656732523,
+          "Foreclosure / OREO": 84.13602546049533,
+          "best": "Foreclosure / OREO"
+        }
+      ]
+    },
+    {
+      "loan_id": "CD-1031",
+      "options": {
+        "Loan modification": 2880911.5376226734,
+        "Note sale": 2236661.7118885485,
+        "Foreclosure / OREO": 2671867.5070875348
+      },
+      "recovery_pct": {
+        "Loan modification": 78.05233101118053,
+        "Note sale": 60.59771638820234,
+        "Foreclosure / OREO": 72.38871598719953
+      },
+      "best": "Loan modification",
+      "mod_if_performs": 3064612.443385592,
+      "mod_if_redefaults": 2594542.18889911,
+      "redefault_prob": 0.3907945759375874,
+      "io_dscr": 1.6260092115957734,
+      "amortizing_dscr": 1.0561369493749417,
+      "breakeven_redefault": 0.8355026350839897,
+      "sector": "Health center",
+      "sensitivity": [
+        {
+          "collateral_shock_%": -30.0,
+          "Loan modification": 72.52558081143427,
+          "Note sale": 60.59771638820234,
+          "Foreclosure / OREO": 56.515791814235705,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": -20.0,
+          "Loan modification": 74.36783087801636,
+          "Note sale": 60.59771638820234,
+          "Foreclosure / OREO": 61.806766538556985,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": -10.0,
+          "Loan modification": 76.21008094459845,
+          "Note sale": 60.59771638820234,
+          "Foreclosure / OREO": 67.09774126287826,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": 0.0,
+          "Loan modification": 78.05233101118053,
+          "Note sale": 60.59771638820234,
+          "Foreclosure / OREO": 72.38871598719953,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": 10.0,
+          "Loan modification": 79.89458107776264,
+          "Note sale": 60.59771638820234,
+          "Foreclosure / OREO": 77.67969071152085,
+          "best": "Loan modification"
+        }
+      ]
+    },
+    {
+      "loan_id": "CD-1007",
+      "options": {
+        "Loan modification": 2861585.6826846222,
+        "Note sale": 2417966.16979196,
+        "Foreclosure / OREO": 3076042.6742083877
+      },
+      "recovery_pct": {
+        "Loan modification": 83.28247039245117,
+        "Note sale": 70.37154161210594,
+        "Foreclosure / OREO": 89.52394278836984
+      },
+      "best": "Foreclosure / OREO",
+      "mod_if_performs": 2852887.660653722,
+      "mod_if_redefaults": 2939867.880962725,
+      "redefault_prob": 0.1,
+      "io_dscr": 1.9608099118576416,
+      "amortizing_dscr": 1.2735990570318496,
+      "breakeven_redefault": 1.0,
+      "sector": "Affordable housing",
+      "sensitivity": [
+        {
+          "collateral_shock_%": -30.0,
+          "Loan modification": 81.42310223852706,
+          "Note sale": 70.37154161210594,
+          "Foreclosure / OREO": 68.65497245890276,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": -20.0,
+          "Loan modification": 82.03551949317846,
+          "Note sale": 70.37154161210594,
+          "Foreclosure / OREO": 75.52855340606521,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": -10.0,
+          "Loan modification": 82.64793674782983,
+          "Note sale": 70.37154161210594,
+          "Foreclosure / OREO": 82.40213435322767,
+          "best": "Loan modification"
+        },
+        {
+          "collateral_shock_%": 0.0,
+          "Loan modification": 83.28247039245117,
+          "Note sale": 70.37154161210594,
+          "Foreclosure / OREO": 89.52394278836984,
+          "best": "Foreclosure / OREO"
+        },
+        {
+          "collateral_shock_%": 10.0,
+          "Loan modification": 84.04696107504171,
+          "Note sale": 70.37154161210594,
+          "Foreclosure / OREO": 98.10434863132538,
+          "best": "Foreclosure / OREO"
+        }
+      ]
+    }
+  ],
+  "actions": {
+    "CD-1018": "Loan modification (expected recovery 75% of balance); send default/reservation of rights letter via counsel; demand current financials",
+    "CD-1005": "Loan modification (expected recovery 82% of balance); send default/reservation of rights letter via counsel; protective advance for delinquent taxes; demand current financials",
+    "CD-1031": "Loan modification (expected recovery 78% of balance); send default/reservation of rights letter via counsel; force-place insurance; protective advance for delinquent taxes",
+    "CD-1007": "Foreclosure / OREO (expected recovery 90% of balance); send default/reservation of rights letter via counsel; protective advance for delinquent taxes; demand current financials",
+    "CD-1003": "Request annual financials; send reservation of rights if not received in 30 days; monthly cash flow monitoring and site visit",
+    "CD-1030": "Start maturity extension or refinance discussion; monthly cash flow monitoring and site visit"
+  }
+}
